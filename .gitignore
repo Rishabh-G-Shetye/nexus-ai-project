@@ -1,0 +1,16 @@
+# Python/Flask specific
+venv/
+__pycache__/
+*.pyc
+.env
+instance/
+
+# Node.js/React specific
+frontend/node_modules/
+frontend/build/
+frontend/.pnp.js
+npm-debug.log*
+yarn-error.log*
+
+# VS Code specific
+.vscode/
